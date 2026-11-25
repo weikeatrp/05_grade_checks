@@ -19,7 +19,7 @@ from grade_average import calculate_average
 )
 def test_average_valid_marks_whole_result(mark_one, mark_two, expected):
     assert calculate_average(mark_one, mark_two) == expected
-
+#test
 
 # Test fractional averages
 @pytest.mark.parametrize(
